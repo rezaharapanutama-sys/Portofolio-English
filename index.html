@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Reza Kurniadi — IT Specialist & Web Developer. Web development, responsive design, website maintenance, IT support. Batam, Indonesia."/>
+  <meta name="author" content="Reza Kurniadi"/>
+  <title>Reza Kurniadi — IT Specialist &amp; Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/variables.css"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/layout.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <link rel="stylesheet" href="css/sections.css"/>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div id="prog"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-name">Reza<span>.</span></div>
+  <div class="ld-track"><div class="ld-fill"></div></div>
+  <div class="ld-dots"><span></span><span></span><span></span></div>
+  <div class="ld-sub">Loading portfolio...</div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVIGATION -->
+<nav id="nav">
+  <div class="nav-logo" onclick="goTo('hero')">Reza<span>.</span></div>
+  <div class="nav-pills">
+    <button class="npill on" data-sec="hero"      onclick="goTo('hero')">Home</button>
+    <button class="npill"    data-sec="about"     onclick="goTo('about')">About</button>
+    <button class="npill"    data-sec="services"  onclick="goTo('services')">Services</button>
+    <button class="npill"    data-sec="portfolio" onclick="goTo('portfolio')">Portfolio</button>
+    <button class="npill"    data-sec="projects"  onclick="goTo('projects')">Projects</button>
+    <button class="npill"    data-sec="blog"      onclick="goTo('blog')">Blog</button>
+    <button class="npill"    data-sec="contact"   onclick="goTo('contact')">Contact</button>
+    <button class="theme-btn" id="thbtn" onclick="toggleTheme()">☀️</button>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <button class="theme-btn" id="thbtn2" onclick="toggleTheme()" style="display:none">☀️</button>
+    <button class="hb" id="hb" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobnav">
+  <button class="npill on" data-sec="hero"      onclick="goTo('hero')">🏠 Home</button>
+  <button class="npill"    data-sec="about"     onclick="goTo('about')">👤 About</button>
+  <button class="npill"    data-sec="services"  onclick="goTo('services')">🚀 Services</button>
+  <button class="npill"    data-sec="portfolio" onclick="goTo('portfolio')">🗂 Portfolio</button>
+  <button class="npill"    data-sec="projects"  onclick="goTo('projects')">🧪 Projects</button>
+  <button class="npill"    data-sec="blog"      onclick="goTo('blog')">✍️ Blog</button>
+  <button class="npill"    data-sec="contact"   onclick="goTo('contact')">📧 Contact</button>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 1 — HERO
+═══════════════════════════════════════════ -->
+<section id="hero" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="wrap" style="position:relative;z-index:1;width:100%">
+    <div class="hero-in">
+      <div>
+        <div class="badge h-badge"><span class="bdot"></span>Available for projects</div>
+        <h1 class="h-title">
+          Hi, I'm Reza<br>
+          <span class="tw-wrap">
+            <span class="ac" id="tw">IT Specialist.</span><span class="tw-cur"></span>
+          </span>
+        </h1>
+        <p class="h-slogan">Improving your digital presence with smart solutions.</p>
+        <p class="h-desc">I help businesses and individuals build powerful web experiences — from custom websites to complete IT solutions. Let's create something great together.</p>
+        <div class="h-btns btn-row">
+          <button class="btn btn-p" onclick="goTo('services')">🚀 Hire Me</button>
+          <a class="btn btn-o" href="assets/pdf/Reza-CV.pdf" download="Reza-CV.pdf">📄 Download CV (PDF)</a>
+          <a class="btn btn-o btn-wa" href="https://wa.me/6287879793999" target="_blank" rel="noopener">💬 WhatsApp</a>
+        </div>
+        <div class="sec-nav">
+          <button class="snav" onclick="goTo('about')">About ↓</button>
+          <button class="snav" onclick="goTo('services')">Services ↓</button>
+          <button class="snav" onclick="goTo('portfolio')">Portfolio ↓</button>
+          <button class="snav" onclick="goTo('projects')">Projects ↓</button>
+          <button class="snav" onclick="goTo('blog')">Blog ↓</button>
+          <button class="snav" onclick="goTo('contact')">Contact ↓</button>
+        </div>
+      </div>
+      <div class="h-right">
+        <div class="av-wrap">
+          <div class="av-circle">👨‍💻</div>
+          <div class="av-r1"></div>
+          <div class="av-r2"></div>
+          <span class="chip c1">⚡ Web Dev</span>
+          <span class="chip c2">📱 Responsive</span>
+          <span class="chip c3">🛠 IT Support</span>
+          <span class="chip c4">🔧 Maintenance</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-ind" onclick="goTo('about')">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="card cp reveal"><div class="snum">50+</div><div class="slbl">Projects Completed</div></div>
+      <div class="card cp reveal"><div class="snum">3+</div><div class="slbl">Years Experience</div></div>
+      <div class="card cp reveal"><div class="snum">100%</div><div class="slbl">Client Satisfaction</div></div>
+      <div class="card cp reveal"><div class="snum">4</div><div class="slbl">Core Services</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 2 — ABOUT
+═══════════════════════════════════════════ -->
+<section id="about" class="sec">
+  <div class="wrap">
+    <span class="lbl reveal">Get to Know Me</span>
+    <h2 class="ttl reveal">The person behind<br>the screen.</h2>
+    <div class="about-grid">
+      <div class="about-stick reveal-l">
+        <div class="av-img">👨‍💻</div>
+        <div class="aname">Reza Kurniadi</div>
+        <div class="arole">IT Specialist &amp; Web Developer</div>
+        <div class="sbars">
+          <div><div class="sb-lbl"><span>Web Development</span><span>90%</span></div><div class="sb-track"><div class="sb-fill" style="width:90%"></div></div></div>
+          <div><div class="sb-lbl"><span>Responsive Design</span><span>88%</span></div><div class="sb-track"><div class="sb-fill" style="width:88%"></div></div></div>
+          <div><div class="sb-lbl"><span>IT Support</span><span>85%</span></div><div class="sb-track"><div class="sb-fill" style="width:85%"></div></div></div>
+          <div><div class="sb-lbl"><span>Web Maintenance</span><span>82%</span></div><div class="sb-track"><div class="sb-fill" style="width:82%"></div></div></div>
+        </div>
+        <a class="btn btn-p" href="assets/pdf/Reza-CV.pdf" download="Reza-CV.pdf" style="width:100%;justify-content:center">📄 Download My CV (PDF)</a>
+        <a class="btn btn-o" href="https://www.linkedin.com/in/reza-kurniadi-65b9823ab/" target="_blank" rel="noopener" style="width:100%;justify-content:center">🔗 LinkedIn</a>
+        <a class="btn btn-o btn-wa" href="https://wa.me/6287879793999" target="_blank" rel="noopener" style="width:100%;justify-content:center">💬 WhatsApp</a>
+      </div>
+      <div class="ab-body reveal-r">
+        <h3>My Story</h3>
+        <p>I'm Reza Kurniadi — an IT Specialist and web developer who turned a deep passion for technology into a real career. What began as curiosity about how websites work has grown into a mission: helping businesses and individuals build strong, reliable digital presences.</p>
+        <p>As a self-driven student and IT enthusiast, I've invested countless hours learning, building, and refining my craft. Every project is a new challenge I approach with energy and full dedication.</p>
+        <h3>Background</h3>
+        <p>With hands-on experience in web development, responsive design, website maintenance, and IT support, I bring both technical expertise and creative thinking to every engagement. I've worked on real-world projects ranging from small business websites to local network setup and security audits.</p>
+        <h3>Passion &amp; Drive</h3>
+        <p>Technology constantly evolves — and I love keeping pace with it. Whatever the challenge, I face it with curiosity and persistence. That drive is what fuels continuous improvement in everything I deliver.</p>
+        <div class="mv-grid">
+          <div class="card cp mv-card reveal"><h4>🎯 Mission</h4><p>To deliver high-quality web and IT solutions that genuinely improve my clients' digital presence and business outcomes.</p></div>
+          <div class="card cp mv-card reveal" style="transition-delay:.1s"><h4>🔭 Vision</h4><p>To become a trusted IT specialist known for excellence, reliability, and meaningful digital impact.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 3 — SERVICES
+═══════════════════════════════════════════ -->
+<section id="services" class="sec">
+  <div class="wrap">
+    <span class="lbl reveal">What I Offer</span>
+    <h2 class="ttl reveal">Services you can<br>order right now.</h2>
+    <p class="sub reveal">Pick a service, click Order Now, fill in a short form — I'll respond within 24 hours with a custom plan and price.</p>
+
+    <div class="svc-grid">
+      <div class="card cp card-top svc-card reveal">
+        <div class="svc-ico">🌐</div>
+        <div class="svc-ttl">Website Development</div>
+        <div class="svc-dsc">Professional, fast, and fully functional websites tailored to your brand — from simple landing pages to complete multi-page business sites with clean, modern code.</div>
+        <div class="svc-ft">
+          <span class="price-tag">Starting at $150</span>
+          <button class="btn btn-p btn-sm" onclick="openOrder('Website Development','Starting at $150')">🛒 Order Now</button>
+        </div>
+      </div>
+      <div class="card cp card-top svc-card reveal" style="transition-delay:.08s">
+        <div class="svc-ico">📱</div>
+        <div class="svc-ttl">Responsive Web Design</div>
+        <div class="svc-dsc">Your website will look and perform perfectly on every device — desktop, tablet, and mobile. Designed with a mobile-first approach for the best experience everywhere.</div>
+        <div class="svc-ft">
+          <span class="price-tag">Starting at $100</span>
+          <button class="btn btn-p btn-sm" onclick="openOrder('Responsive Web Design','Starting at $100')">🛒 Order Now</button>
+        </div>
+      </div>
+      <div class="card cp card-top svc-card reveal" style="transition-delay:.16s">
+        <div class="svc-ico">🔧</div>
+        <div class="svc-ttl">Website Maintenance</div>
+        <div class="svc-dsc">Keep your website updated, secure, and running at peak performance. Monthly service includes content updates, bug fixes, security monitoring, and performance optimization.</div>
+        <div class="svc-ft">
+          <span class="price-tag">Starting at $50 / month</span>
+          <button class="btn btn-p btn-sm" onclick="openOrder('Website Maintenance','Starting at $50/month')">🛒 Order Now</button>
+        </div>
+      </div>
+      <div class="card cp card-top svc-card reveal" style="transition-delay:.24s">
+        <div class="svc-ico">🛠</div>
+        <div class="svc-ttl">IT Support Services</div>
+        <div class="svc-dsc">Software troubleshooting, network setup, hardware advice, device configuration, and general IT consultations for individuals and small businesses.</div>
+        <div class="svc-ft">
+          <span class="price-tag">Starting at $40 / session</span>
+          <button class="btn btn-p btn-sm" onclick="openOrder('IT Support Services','Starting at $40/session')">🛒 Order Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card cp reveal" style="display:flex;align-items:center;gap:20px;margin-top:20px;flex-wrap:wrap">
+      <span style="font-size:2rem">💬</span>
+      <div style="flex:1;min-width:180px">
+        <strong>Need a custom package?</strong>
+        <p style="color:var(--muted);font-size:.88rem;margin-top:4px">All prices above are starting points. Final cost depends on project scope and timeline. Chat directly to discuss!</p>
+      </div>
+      <a class="btn btn-o btn-wa" href="https://wa.me/6287879793999" target="_blank" rel="noopener" style="flex-shrink:0">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 4 — PORTFOLIO
+═══════════════════════════════════════════ -->
+<section id="portfolio" class="sec">
+  <div class="wrap">
+    <span class="lbl reveal">My Work</span>
+    <h2 class="ttl reveal">Projects &amp; real results.</h2>
+    <p class="sub reveal">A selection of real projects that demonstrate my skills in web development, design, and IT support.</p>
+
+    <div class="port-grid">
+      <div class="card port-card reveal"><div class="port-thumb">🛍️</div><div class="port-body"><span class="tag">Web Dev</span><h4>E-Commerce Landing Page</h4><p>Fully responsive product landing page with interactive UI and clean code — designed to convert visitors into paying customers.</p></div></div>
+      <div class="card port-card reveal" style="transition-delay:.08s"><div class="port-thumb">🏢</div><div class="port-body"><span class="tag">Business</span><h4>Multi-Page Business Website</h4><p>Complete website for a local business — contact form, service listings, about page, and Google Maps integration.</p></div></div>
+      <div class="card port-card reveal" style="transition-delay:.16s"><div class="port-thumb">📱</div><div class="port-body"><span class="tag">Responsive</span><h4>Mobile-First Redesign</h4><p>Rebuilt an outdated website from scratch with a mobile-first approach, significantly improving load time and UX across all devices.</p></div></div>
+      <div class="card port-card reveal" style="transition-delay:.24s"><div class="port-thumb">🔒</div><div class="port-body"><span class="tag">IT Support</span><h4>Office Network Setup</h4><p>Configured a secure local network — router settings, firewall rules, user access control, and security documentation.</p></div></div>
+      <div class="card port-card reveal" style="transition-delay:.32s"><div class="port-thumb">🎓</div><div class="port-body"><span class="tag">Certification</span><h4>Web Development Certification</h4><p>Completed an accredited web development program covering HTML5, CSS3, JavaScript ES6+, and responsive design — graduated with distinction.</p></div></div>
+      <div class="card port-card reveal" style="transition-delay:.40s"><div class="port-thumb">⚙️</div><div class="port-body"><span class="tag">Maintenance</span><h4>Ongoing Maintenance (3 Clients)</h4><p>Monthly maintenance for 3 active business websites — content updates, security monitoring, uptime checks, and performance reports.</p></div></div>
+    </div>
+
+    <!-- Testimonials -->
+    <div style="margin-top:68px">
+      <span class="lbl reveal">Client Reviews</span>
+      <h3 class="ttl reveal" style="font-size:clamp(1.4rem,2.5vw,2rem)">What my clients say.</h3>
+      <div class="testi-grid">
+        <div class="card cp reveal" style="position:relative">
+          <div class="testi-q">"</div>
+          <p class="testi-txt">"Reza built our company website in less than a week. The design was clean, professional, and exactly what we envisioned. Communication was excellent throughout the whole process."</p>
+          <div class="testi-auth"><div class="testi-av">👨‍💼</div><div><div class="tname">Ahmad Fauzi</div><div class="trole">Owner, Fauzi Trading Co.</div><div class="tstars">★★★★★</div></div></div>
+        </div>
+        <div class="card cp reveal" style="position:relative;transition-delay:.1s">
+          <div class="testi-q">"</div>
+          <p class="testi-txt">"A network issue that had been bothering our office for weeks was resolved by Reza remotely in under 30 minutes. Highly recommended for IT support!"</p>
+          <div class="testi-auth"><div class="testi-av">👩‍💼</div><div><div class="tname">Siti Rahayu</div><div class="trole">Manager, CV Berkah Jaya</div><div class="tstars">★★★★★</div></div></div>
+        </div>
+        <div class="card cp reveal" style="position:relative;transition-delay:.2s">
+          <div class="testi-q">"</div>
+          <p class="testi-txt">"The website redesign made our business look far more credible. We started receiving more client inquiries in the very first week. Reza truly understands what clients need."</p>
+          <div class="testi-auth"><div class="testi-av">👨‍🍳</div><div><div class="tname">Budi Santoso</div><div class="trole">Owner, Warung Budi</div><div class="tstars">★★★★★</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 5 — PROJECTS & TESTING
+═══════════════════════════════════════════ -->
+<section id="projects" class="sec">
+  <div class="wrap">
+    <span class="lbl reveal">Behind the Scenes</span>
+    <h2 class="ttl reveal">Projects &amp; Testing Results.</h2>
+    <p class="sub reveal">Real experiments, testing outcomes, and development projects — documenting what I've built, tested, and learned along the way.</p>
+
+    <div class="proj-filter reveal">
+      <button class="flt on" onclick="filterProj('all',this)">All</button>
+      <button class="flt" onclick="filterProj('web',this)">Web Dev</button>
+      <button class="flt" onclick="filterProj('responsive',this)">Responsive</button>
+      <button class="flt" onclick="filterProj('it',this)">IT / Network</button>
+      <button class="flt" onclick="filterProj('testing',this)">Testing</button>
+    </div>
+
+    <div class="proj-grid">
+      <div class="card pj-card reveal" data-cat="web"><div class="pj-hd"><div class="pj-ico">🌐</div><span class="pj-st st-done">✅ Done</span></div><div class="pj-bd"><h4>Business Landing Page v2</h4><p>Rebuilt using HTML5, CSS Grid, and vanilla JS — focused on full accessibility and performance.</p><div class="tech-row"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS Grid</span><span class="tech-tag">JavaScript</span></div><div class="pj-res"><strong>🧪 Result</strong>Lighthouse: Performance 97, Accessibility 95, SEO 100. Load time under 1.2s.</div></div></div>
+      <div class="card pj-card reveal" style="transition-delay:.08s" data-cat="responsive"><div class="pj-hd"><div class="pj-ico">📱</div><span class="pj-st st-done">✅ Done</span></div><div class="pj-bd"><h4>Mobile Responsiveness Testing</h4><p>5 layouts tested across 12 device sizes. Found and fixed 8 layout-breaking issues.</p><div class="tech-row"><span class="tech-tag">CSS Flexbox</span><span class="tech-tag">Media Queries</span><span class="tech-tag">DevTools</span></div><div class="pj-res"><strong>🧪 Result</strong>All 12 breakpoints passed. Zero overflow. Consistent on iOS Safari &amp; Android Chrome.</div></div></div>
+      <div class="card pj-card reveal" style="transition-delay:.16s" data-cat="it"><div class="pj-hd"><div class="pj-ico">🔌</div><span class="pj-st st-done">✅ Done</span></div><div class="pj-bd"><h4>Network Security Audit</h4><p>Audited a small office network — found and fixed open ports, weak passwords, and outdated firmware.</p><div class="tech-row"><span class="tech-tag">Nmap</span><span class="tech-tag">Wireshark</span><span class="tech-tag">Router Config</span></div><div class="pj-res"><strong>🧪 Result</strong>3 ports closed, 2 firmware updates applied. Passes basic pen-testing checklist.</div></div></div>
+      <div class="card pj-card reveal" style="transition-delay:.24s" data-cat="testing"><div class="pj-hd"><div class="pj-ico">⚡</div><span class="pj-st st-done">✅ Done</span></div><div class="pj-bd"><h4>Page Speed Optimization</h4><p>Optimized images to WebP, minified CSS/JS, added lazy loading and browser caching. Measured before and after.</p><div class="tech-row"><span class="tech-tag">PageSpeed</span><span class="tech-tag">GTmetrix</span><span class="tech-tag">WebP</span></div><div class="pj-res"><strong>🧪 Result</strong>Load time 4.3s → 1.1s. Page weight -68%. GTmetrix grade C → A.</div></div></div>
+      <div class="card pj-card reveal" style="transition-delay:.32s" data-cat="web"><div class="pj-hd"><div class="pj-ico">🎨</div><span class="pj-st st-wip">⏳ Ongoing</span></div><div class="pj-bd"><h4>This Portfolio — Single Page Scroll</h4><p>Dark/light mode, typewriter, loader, blog reader, scroll reveal, WA float button — all in one page.</p><div class="tech-row"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS Animations</span><span class="tech-tag">Vanilla JS</span></div><div class="pj-res"><strong>🔄 Status</strong>All sections live. Scroll-based nav active. All features functional.</div></div></div>
+      <div class="card pj-card reveal" style="transition-delay:.40s" data-cat="it"><div class="pj-hd"><div class="pj-ico">🛠</div><span class="pj-st st-test">🔬 Testing</span></div><div class="pj-bd"><h4>Remote Desktop Support Setup</h4><p>Configured AnyDesk + Windows Quick Assist for reliable remote IT assistance for clients.</p><div class="tech-row"><span class="tech-tag">Windows 11</span><span class="tech-tag">AnyDesk</span><span class="tech-tag">Remote Desktop</span></div><div class="pj-res"><strong>🔬 Result</strong>Avg latency 24ms. Stable sessions 60+ min. Onboarding documentation completed.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 6 — BLOG
+═══════════════════════════════════════════ -->
+<section id="blog" class="sec">
+  <div class="wrap">
+    <span class="lbl reveal">Knowledge &amp; Insights</span>
+    <h2 class="ttl reveal">Blog &amp; IT Articles.</h2>
+    <p class="sub reveal">I write about web development, IT tips, and freelancing — sharing what I've learned from real projects. Click any article to read.</p>
+
+    <div class="blog-grid">
+      <div class="card blog-card reveal" onclick="openBlog(1)"><div class="blog-thumb">⚡</div><div class="blog-body"><div class="blog-meta"><span>📅 Jan 2025</span><span>⏱ 5 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">Performance</span><h4>How I Cut Website Load Time from 4.3s to 1.1s</h4><p>The exact techniques I used to reduce a real client's website load time by 74% — no frameworks needed.</p><span class="blog-rd">Read article →</span></div></div>
+      <div class="card blog-card reveal" style="transition-delay:.08s" onclick="openBlog(2)"><div class="blog-thumb">🔒</div><div class="blog-body"><div class="blog-meta"><span>📅 Dec 2024</span><span>⏱ 7 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">IT Security</span><h4>Basic Network Security Checklist for Small Offices</h4><p>The checklist I use when performing IT security audits for small business clients.</p><span class="blog-rd">Read article →</span></div></div>
+      <div class="card blog-card reveal" style="transition-delay:.16s" onclick="openBlog(3)"><div class="blog-thumb">📱</div><div class="blog-body"><div class="blog-meta"><span>📅 Nov 2024</span><span>⏱ 4 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">Web Design</span><h4>Why I Always Build Mobile-First (And You Should Too)</h4><p>Over 60% of web traffic comes from mobile. Here's how mobile-first workflow transformed every project I work on.</p><span class="blog-rd">Read article →</span></div></div>
+      <div class="card blog-card reveal" style="transition-delay:.24s" onclick="openBlog(4)"><div class="blog-thumb">🛠</div><div class="blog-body"><div class="blog-meta"><span>📅 Oct 2024</span><span>⏱ 6 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">IT Tips</span><h4>Setting Up Remote Desktop Support the Right Way</h4><p>Remote IT support saves hours of travel time. Here's how I set it up securely for my clients.</p><span class="blog-rd">Read article →</span></div></div>
+      <div class="card blog-card reveal" style="transition-delay:.32s" onclick="openBlog(5)"><div class="blog-thumb">🌐</div><div class="blog-body"><div class="blog-meta"><span>📅 Sep 2024</span><span>⏱ 5 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">Web Dev</span><h4>HTML, CSS &amp; JS: Do You Really Need a Framework?</h4><p>Everyone pushes React and Vue. But for most client projects, vanilla outperforms them in speed and simplicity.</p><span class="blog-rd">Read article →</span></div></div>
+      <div class="card blog-card reveal" style="transition-delay:.40s" onclick="openBlog(6)"><div class="blog-thumb">🎯</div><div class="blog-body"><div class="blog-meta"><span>📅 Aug 2024</span><span>⏱ 6 min</span></div><span class="tag" style="margin-bottom:10px;display:inline-block">Freelance</span><h4>How to Price Your Freelance Web Development Services</h4><p>Pricing is the hardest part of freelancing. Here's the framework I use to quote projects confidently.</p><span class="blog-rd">Read article →</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════
+     SECTION 7 — CONTACT
+═══════════════════════════════════════════ -->
+<section id="contact" class="sec" style="padding-bottom:110px">
+  <div class="wrap">
+    <span class="lbl reveal">Get In Touch</span>
+    <h2 class="ttl reveal">Let's work together<br>on something great.</h2>
+    <p class="sub reveal">Have a project in mind? Need IT help? Fill in the form below or reach out directly — I respond within 24 hours.</p>
+
+    <div class="ct-grid">
+      <div class="ct-items reveal-l">
+        <div class="card cp ct-item">
+          <div class="ct-ico">📧</div>
+          <div><h4>Email</h4><p><a href="mailto:rezaharapanutama@gmail.com">rezaharapanutama@gmail.com</a></p></div>
+        </div>
+        <div class="card cp ct-item">
+          <div class="ct-ico">💬</div>
+          <div><h4>WhatsApp</h4><p><a href="https://wa.me/6287879793999" target="_blank" rel="noopener">+62 878-7979-3999</a></p></div>
+        </div>
+        <div class="card cp ct-item">
+          <div class="ct-ico">🔗</div>
+          <div><h4>LinkedIn</h4><p><a href="https://www.linkedin.com/in/reza-kurniadi-65b9823ab/" target="_blank" rel="noopener">reza-kurniadi-65b9823ab</a></p></div>
+        </div>
+        <div class="card cp ct-item">
+          <div class="ct-ico">📍</div>
+          <div><h4>Location</h4><p>Batam, Riau Islands, Indonesia</p></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+          <a class="btn btn-p" href="assets/pdf/Reza-CV.pdf" download="Reza-CV.pdf" style="justify-content:center">📄 Download CV (PDF)</a>
+          <a class="btn btn-o btn-wa" href="https://wa.me/6287879793999" target="_blank" rel="noopener" style="justify-content:center">💬 Chat on WhatsApp Now</a>
+          <a class="btn btn-o" href="https://www.linkedin.com/in/reza-kurniadi-65b9823ab/" target="_blank" rel="noopener" style="justify-content:center">🔗 Connect on LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="ct-form reveal-r">
+        <div class="frow">
+          <div class="fg"><label class="fl">Your Name *</label><input class="fc" type="text" id="cf-n" placeholder="John Doe"/></div>
+          <div class="fg"><label class="fl">Email *</label><input class="fc" type="email" id="cf-e" placeholder="john@email.com"/></div>
+        </div>
+        <div class="fg"><label class="fl">Subject / Service Interested In</label><input class="fc" type="text" id="cf-s" placeholder="e.g. Website Development, IT Support, etc."/></div>
+        <div class="fg"><label class="fl">Message *</label><textarea class="fc" id="cf-m" placeholder="Tell me about your project or needs — the more detail, the better..."></textarea></div>
+        <button class="btn btn-p" onclick="submitForm()" style="width:100%;justify-content:center;font-size:1rem">🚀 Send Message</button>
+        <p style="text-align:center;margin-top:14px;font-size:.82rem;color:var(--muted)">
+          Or chat directly: <a href="https://wa.me/6287879793999" target="_blank" rel="noopener" style="color:#25D366;font-weight:600">💬 +62 878-7979-3999</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <strong>Reza Kurniadi</strong> — IT Specialist &amp; Web Developer · Batam, Indonesia</p>
+  <div class="ft-links">
+    <a href="mailto:rezaharapanutama@gmail.com">Email</a>
+    <a href="https://wa.me/6287879793999" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.linkedin.com/in/reza-kurniadi-65b9823ab/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="assets/pdf/Reza-CV.pdf" download="Reza-CV.pdf">Download CV</a>
+    <a href="#" onclick="goTo('hero');return false">↑ Top</a>
+  </div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="overlay" id="m-ov">
+  <div class="modal">
+    <button class="mcl" onclick="closeOrder()">&#x2715;</button>
+    <div class="mttl" id="m-ttl">Order Service</div>
+    <div class="mprice" id="m-price"></div>
+    <div class="mform">
+      <input class="fc" type="text"  id="o-name"  placeholder="Your full name *"/>
+      <input class="fc" type="email" id="o-email" placeholder="Your email address *"/>
+      <input class="fc" type="text"  id="o-phone" placeholder="WhatsApp / phone (optional)"/>
+      <textarea class="fc" id="o-desc" placeholder="Describe what you need — the more detail, the better for quoting..."></textarea>
+      <button class="btn btn-p" onclick="submitOrder()" style="justify-content:center">📩 Submit Order</button>
+      <p style="text-align:center;font-size:.8rem;color:var(--muted);margin-top:8px">
+        Or reach out directly: <a href="https://wa.me/6287879793999" target="_blank" style="color:#25D366;font-weight:600">💬 WhatsApp +62 878-7979-3999</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- BLOG READER -->
+<div class="br-ov" id="br-ov">
+  <div class="br">
+    <button class="br-cl" onclick="closeBlog()">&#x2715;</button>
+    <div id="br-tag" class="tag" style="margin-bottom:14px"></div>
+    <h2 id="br-ttl"></h2>
+    <div class="blog-meta" style="margin-top:10px"><span id="br-date"></span>&nbsp;&nbsp;<span id="br-time"></span></div>
+    <div class="br-div"></div>
+    <div class="br-body" id="br-body"></div>
+    <div class="br-div"></div>
+    <div style="text-align:center">
+      <p style="color:var(--muted);font-size:.9rem;margin-bottom:16px">Found this helpful? Let's talk about your project.</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-p" onclick="closeBlog();goTo('contact')">📧 Get In Touch</button>
+        <a class="btn btn-o btn-wa" href="https://wa.me/6287879793999" target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WA FLOAT BUTTON -->
+<a class="wa-float" href="https://wa.me/6287879793999" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <div class="wa-ico">💬</div>
+  <span class="wa-lbl">Chat on WhatsApp</span>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" title="Back to top">↑</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
